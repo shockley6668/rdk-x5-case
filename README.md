@@ -34,3 +34,7 @@ IMU 的高度是按图纸叠加算出来的，没有实物测量。
 - `front_print.stl`、`back_print.stl`：前框和后壳，直接切片打印
 - `case.step`：两件装好的位置，可导入 Fusion 等 CAD 修改
 - `case.py`：生成外壳的源文件（CadQuery 2.4），运行 `python case.py` 重新导出
+
+## 许可证
+
+[Apache-2.0](LICENSE)
